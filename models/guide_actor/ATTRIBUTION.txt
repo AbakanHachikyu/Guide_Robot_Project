@@ -1,0 +1,5 @@
+Actor ("walk.dae"), uploaded by Mingfei, Gazebo Fuel, version 1 (2019-08-21).
+Original source: https://fuel.gazebosim.org/1.0/Mingfei/models/actor/1/actor.zip
+Metadata: https://fuel.gazebosim.org/1.0/Mingfei/models/actor
+License: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+The DAE file is unmodified. Its world placement and trajectory are original.

@@ -1,0 +1,1 @@
+<sdf version="1.9"><actor name="guide_human_asset"><skin><filename>model://guide_actor/meshes/walk.dae</filename><scale>1</scale></skin><animation name="walk"><filename>model://guide_actor/meshes/walk.dae</filename><scale>1</scale><interpolate_x>true</interpolate_x></animation></actor></sdf>
